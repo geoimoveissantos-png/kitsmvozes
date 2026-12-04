@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Knight AI</string>
+    <string name="kitt_subtitle">KNIGHT INDUSTRIES TWO THOUSAND • COCKPIT OS</string>
+    <string name="demo_ai_notice">Modo Demonstrativo: respostas de IA simuladas localmente. Conecte o Firebase AI Logic para ativar o Gemini em tempo real.</string>
+    <string name="mic_permission_rationale">Permita o acesso ao microfone para conversar por voz com o K.I.T.T.</string>
+    <string name="fishaudio_missing_key">Chave FISHAUDIO_API_KEY não configurada no painel Secrets do AI Studio. Usando voz neural local como fallback.</string>
+    <string name="gemini_voice_notice">Voz Gemini (gemini-3.1-flash-tts-preview) requer Firebase AI Logic ativo. Usando voz neural local para reprodução.</string>
+</resources>
